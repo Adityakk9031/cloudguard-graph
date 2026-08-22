@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  cloudguard-graph:
+    build: .
+    container_name: cloudguard-graph-app
+    ports:
+      - "8000:8000"
+    environment:
+      - COGNODB_URI=${COGNODB_URI}
+      - COGNODB_USER=${COGNODB_USER:-cognodb}
+      - COGNODB_PASSWORD=${COGNODB_PASSWORD}
+      - PORT=8000
+    restart: unless-stopped

@@ -1,0 +1,69 @@
+# Version Control Ignore Rules for CloudGuard Graph
+
+# Secrets & Local Configurations
+.env
+.env.local
+.env.*.local
+*.env
+
+# Dependencies & Package Managers
+node_modules/
+jspm_packages/
+web_modules/
+.npm
+.eslintcache
+package-lock.json
+
+# Build Outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Python caching & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Operating System Files
+DS_Store
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs & Text Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Antigravity Brain Task directories
+.system_generated/
+scratch/
+.gemini/
