@@ -269,8 +269,8 @@ congodb/
 
 ## 🎥 8. Hosted Demo & Submission
 
-- **Repository**: [GitHub Repository URL](https://github.com/your-username/cloudguard-graph)
-- **Hosted Demo**: [Live Application Demo](https://cloudguard-graph.onrender.com)
+- **Repository**: [GitHub Repository URL](https://github.com/Adityakk9031/cloudguard-graph)
+- **Hosted Demo**: [Live Application Demo](https://cloudguard-graph-api.onrender.com)
 - **Screen Recording**: [Loom / Video Walkthrough](https://loom.com/share/...)
 - **Author**: Wexa AI Take-Home Candidate
 - **Contact**: `hr@wexa.ai`
